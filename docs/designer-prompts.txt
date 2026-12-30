@@ -1,0 +1,84 @@
+HIGH-LEVEL DESIGNER ANIMATION PROMPTS FOR PURE-CODE EXTRACTED OBJECTS
+Target Primitives: Particle Grids (x, y, z, r, g, b, a), SVG Vector Paths, 2.5D Depth Meshes, Masked Layers
+Constraint: Pure deterministic code (Canvas 2D / SVG / WebGL / Three.js) — Zero image/video credits.
+
+--------------------------------------------------------------------------------
+01. VORTEX SPIRAL ASSEMBLY (Archimedean / Logarithmic Inflow)
+--------------------------------------------------------------------------------
+PROMPT:
+"Choreograph all extracted object points/elements to assemble from an outer logarithmic spiral into their exact home coordinates (homeX, homeY). Start particles at radius R = maxViewport * 1.15 with angular offset theta = baseAngle + distanceFromCenter * 0.012. Decay radius exponentially using cubic-out easing over 1.8s while keeping angular velocity proportional to 1 / sqrt(R + 1) so inner details lock in crisply before outer accents. Add a subtle tangential hover swirl that gently winds nearby elements by 12 degrees and springs back with damping 0.88."
+
+--------------------------------------------------------------------------------
+02. LAMINAR FLOW FIELD (Perlin / Simplex Curl Drift)
+--------------------------------------------------------------------------------
+PROMPT:
+"Animate the extracted object as a living silk tapestry driven by a 2D divergence-free curl-noise flow field. Preserve 70% structural legibility by tethering every point to its home coordinate with a soft harmonic spring (stiffness 0.06, damping 0.84) while applying gentle directional advection scaled by pixel luminance (highlights drift farther than shadows). On pointer movement, inject velocity along the cursor tangent vector so the image parts like water and seamlessly heals behind it."
+
+--------------------------------------------------------------------------------
+03. EDITORIAL GLITCH & RGB CHROMATIC SPLIT
+--------------------------------------------------------------------------------
+PROMPT:
+"Apply a restrained, gallery-grade digital glitch choreography to the extracted object—never harsh strobing. Split the render into three color-channel layers (R, G, B) offset laterally by ±2px at rest and spiking briefly to ±14px during short 90ms burst windows triggered on click or periodic 4.2s intervals. Combine horizontal slice displacement (8 to 16 randomized row bands) with crisp step-easing and immediate snap-back to zero distortion, keeping silhouettes sharp and legible."
+
+--------------------------------------------------------------------------------
+04. LIQUID SILK RIPPLE (Radial Wave & Specular Lift)
+--------------------------------------------------------------------------------
+PROMPT:
+"Treat the extracted object coordinates as a tensioned fluid surface. On idle, emit a slow diagonal sine wave (wavelength 280px, amplitude 3px, speed 0.9 rad/s) modulating scale or Z-depth smoothly across the mesh/grid. On click or tap, trigger an expanding concentric ripple ring (damped Bessel-like falloff) that subtly displaces points outward along the radial normal and boosts local brightness by up to 18% along the wave crest before fading to calm stillness."
+
+--------------------------------------------------------------------------------
+05. ARCHITECTURAL CONTOUR DRAW (Staggered SVG Stroke-to-Fill)
+--------------------------------------------------------------------------------
+PROMPT:
+"For SVG vector-traced objects, animate every extracted &lt;path&gt; in a deliberate architectural drafting sequence. Phase 1 (0–1.2s): Reveal strokes using stroke-dashoffset animation ordered from largest structural perimeter down to finest interior detail, with 35ms stagger and expo-out easing. Phase 2 (0.9–1.8s): Crossfade each path's fill opacity from 0 to 1 using its quantized dominant hex color while retracting stroke width to 0px. Enable click-to-isolate hover focus that dims non-selected paths to 25% opacity."
+
+--------------------------------------------------------------------------------
+06. MAGNETIC CONSTELLATION (Node Attraction & Hairline Links)
+--------------------------------------------------------------------------------
+PROMPT:
+"Render a refined sparse subset (600–1,200 key contrast/edge points) from the extracted photo as luminous nodes connected by ultra-thin (0.6px) proximity lines tinted by averaged endpoint RGB values. Drift each node gently in a bounded Lissajous micro-orbit (±4px). Fade line alpha inversely with distance (visible only under 42px). When the cursor approaches within 110px, gently pull nodes toward a magnetic ring around the pointer—forming an elastic geometric lens without breaking the underlying silhouette."
+
+--------------------------------------------------------------------------------
+07. 2.5D DEPTH PARALLAX & STUDIO RELIGHT (Tilt Mesh)
+--------------------------------------------------------------------------------
+PROMPT:
+"Map the extracted object onto a subdivided plane displaced along the Z-axis by its grayscale luminance or local depth map. Bind pointer coordinates (normalized -1 to 1) with inertial smoothing (lerp 0.07) to drive subtle camera pitch and yaw (±10 degrees max). Add a virtual key light that sweeps across surface normals in opposition to cursor movement, revealing delicate rim highlights on elevated foreground contours while softening background shadows."
+
+--------------------------------------------------------------------------------
+08. SANDPOUR / GRAVITY SETTLE (Crystalline Recomposition)
+--------------------------------------------------------------------------------
+PROMPT:
+"Choreograph an elegant reveal where every pixel particle drops from slightly staggered elevations above its home position under soft gravity (0.45 px/frame^2) with individualized air drag derived from color saturation. Instead of noisy bouncing, settle each particle onto its exact (homeX, homeY) using an under-damped magnetic snap on the final 14px. On double-click, release the magnetic lock so the object cascades delicately downward like colored quartz sand before rising to reform."
+
+--------------------------------------------------------------------------------
+09. ORIGAMI RIBBON UNFOLD (Slice Strip Rotation)
+--------------------------------------------------------------------------------
+PROMPT:
+"Slice the extracted object into 18 to 24 vertical or diagonal geometric bands (each retaining its original color mask/region). Sequence the entrance as a calm 3D perspective fold (perspective 1000px): rotate each ribbon smoothly from rotateY(-78deg) and opacity 0 into flat alignment at 0deg using cubic-bezier(0.22, 1, 0.36, 1) with 45ms alternating stagger. Subtle idle tilt along the fold seam keeps the piece feeling sculptural and tactile."
+
+--------------------------------------------------------------------------------
+10. HALFTONE BREATHE (Luminance-Driven Optical Pulse)
+--------------------------------------------------------------------------------
+PROMPT:
+"Re-interpret the extracted pixel array as a crisp Swiss-editorial halftone grid where each dot's radius corresponds to local pixel darkness or saturation. Drive a slow, meditative breathing cycle (period 6.5s, sine easing) that shifts dot radii by ±15% in a diagonal phase wave across the canvas. Moving the cursor acts as a focal aperture—tightening dots inside a 90px radius for razor-sharp photographic clarity while softening surrounding dots into airy geometric abstraction."
+
+--------------------------------------------------------------------------------
+11. CHRONO-ECHO TRAIL (Harmonic Motion Smear)
+--------------------------------------------------------------------------------
+PROMPT:
+"When the extracted object or its user-dragged layer translates or orbits, render 5 translucent trailing echo copies spaced by progressive time lag (lerp factors 0.25 down to 0.06) and decaying opacity (0.45 down to 0.08). Tint earlier echoes subtly toward the image's secondary extracted palette color for a painterly, long-exposure aesthetic that snaps cleanly back to a crisp single silhouette the instant motion stops."
+
+--------------------------------------------------------------------------------
+12. KINETIC BLOOM (Radial Color-Order Expansion)
+--------------------------------------------------------------------------------
+PROMPT:
+"Group extracted points or SVG paths by color luminance band (darkest anchors first, midtones second, bright highlights last). Choreograph an organic bloom from the object's visual centroid outward: expand dark anchors to form the silhouette foundation (0–0.7s), unfurl midtones with soft overshoot (0.3–1.2s), and float highlight accents into position last (0.7–1.6s) with a delicate scale pulse from 0.4 to 1.0."
+
+--------------------------------------------------------------------------------
+UNIVERSAL DESIGNER RESTRAINT RULES (APPEND TO ANY PROMPT)
+--------------------------------------------------------------------------------
+- Use custom cubic-bezier easing (e.g., 0.22, 1, 0.36, 1) or damped springs; never linear transitions.
+- Maintain a clear hero focal point; idle motion stays subtle (<= 4px drift, >= 5s cycle).
+- Enforce pointer inertia (lerp 0.06–0.12) so interactions feel weighted and physical, never jittery.
+- Respect `prefers-reduced-motion` by falling back smoothly to the static final assembled state.
+- Target steady 60 FPS: cap 2D Canvas particles at 2k–10k; offload 50k+ points or shaders to WebGL.

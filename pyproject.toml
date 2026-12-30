@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photocode"
+version = "1.0.0"
+description = "Rebuild a picture as an animation of dots, maths symbols or characters."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["pillow>=9.1", "numpy>=1.22"]
+
+[project.optional-dependencies]
+trace = ["opencv-python-headless>=4.7"]
+media = ["playwright>=1.40"]
+dev = ["pytest>=7", "opencv-python-headless>=4.7"]
+
+[project.scripts]
+photocode = "photocode.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+photocode = ["web/*", "web/animations/*.js"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
